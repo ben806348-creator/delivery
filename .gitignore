@@ -8,3 +8,9 @@ catboost_info/
 data/
 # 參考論文（非本人著作）
 LaDe*.pdf
+
+# 報告沒用到的圖與測試檔（只留本機）
+image-4.png
+image-5.png
+image.png
+test.ipynb
